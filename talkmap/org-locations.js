@@ -13,5 +13,10 @@ var addressPoints = [
     "Long-Term Memory Behavior in Colorado River Streamflow Reconstructions and Implications for Drought Under Prolonged Warming<br />Annual Graduate & Professional Student Research Forum; Las Vegas, NV",
     36.1674263,
     -115.1484131
+  ],
+  [
+    "A Bayesian Method for Computing Uncertainties in Tree-Ring Widths in Dendrochronological Studies<br />American Association of Geographers (AAG) Annual Meeting; San Francisco, CA",
+    37.7879363,
+    -122.4075201
   ]
 ];
