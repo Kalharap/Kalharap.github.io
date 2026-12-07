@@ -5,8 +5,12 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign items = site.teaching | sort: "date" | reverse %}
+{% for post in items %}
+  <div style="font-size: 0.9em; line-height: 1.5; margin-bottom: 1.2em;">
+    <div style="font-weight: bold;">{{ post.title }}</div>
+    <div>{{ post.role }}, <i>{{ post.venue }}</i></div>
+    <div>{{ post.terms }}</div>
+    {% if post.description %}<div style="opacity: 0.8; margin-top: 0.3em;">{{ post.description }}</div>{% endif %}
+  </div>
 {% endfor %}
