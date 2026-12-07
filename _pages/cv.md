@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<a href="/files/Kalhara_Perera_CV.pdf">Download full CV (PDF)</a>
+
 
 Education
 ======
@@ -19,7 +19,7 @@ Education
 * **B.Sc.(Honors) in Physics**, University of Sri Jayewardenepura, Sri Lanka, 2020
   * Advisor: Dr. W.W.P. De Silva
   * Thesis: Band-Gap Engineering In Alkaline-Earth Metal Intercalated Twisted Bi-layer Graphene
-  * * GPA: 3.58/4.00
+  * GPA: 3.58/4.00
 
 Work experience
 ======
@@ -37,8 +37,7 @@ Skills
 * **Machine learning:** Deep learning for image segmentation (TransUNet), GPU training on Google Colab
 * **Dendrochronology:** Tree-ring streamflow reconstruction (stepwise, PCA and KNN regression), calibration–verification methods
 
-Awards
-======
+
 Awards
 ======
 * **Mar 2026: UNLV Graduate & Professional Student Association (GPSA) Scholarship Grant**
