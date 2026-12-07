@@ -5,5 +5,5 @@ type: "Talk"
 authors: '<b>Kalhara Perera</b>, George Rhee'
 venue: "Colorado River Basin Symposium on Sustainable Energy, Environment, and Urban Development"
 location: "Las Vegas, NV"
-date: 2024-03
+date: 2024-03-01
 ---
