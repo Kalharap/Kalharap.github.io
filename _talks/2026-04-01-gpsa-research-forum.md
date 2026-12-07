@@ -5,5 +5,5 @@ type: "Talk"
 authors: '<b>Kalhara Perera</b>, George Rhee, Kevin Parrish'
 venue: "Annual Graduate & Professional Student Research Forum"
 location: "Las Vegas, NV"
-date: 2026-04
+date: 2026-04-01
 ---
