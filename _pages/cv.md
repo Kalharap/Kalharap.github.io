@@ -54,3 +54,10 @@ Summer schools
 * **2026: Dendro Field School**, University of Idaho, Moscow, ID
 * **2024: Dendro Field School**, Mountain Lake Biological Station, Pembroke, VA
 
+
+Professional associations
+======
+* **American Geophysical Union (AGU)**, 2025 – Present
+* **Tree-Ring Society**, 2024 – 2025, 2026 – Present
+* **Institute of Physics Sri Lanka (IPSL)**, 2020 – Present
+
