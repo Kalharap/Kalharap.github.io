@@ -1,10 +1,9 @@
 ---
-title: "YOUR TALK TITLE"
+title: "Long-Term Memory Behavior in Colorado River Streamflow Reconstructions and Implications for Drought Under Prolonged Warming"
 collection: talks
 type: "Talk"
-authors: '<b>Kalhara Perera</b>, George Rhee'
-venue: "AGU Annual Meeting 2026"
-location: "CITY, STATE"
-date: 2026-12-DD
-description: 'Optional one-line summary.'
+authors: '<b>Kalhara Perera</b>, George Rhee, Kevin Parrish'
+venue: "Annual Graduate & Professional Student Research Forum"
+location: "Las Vegas, NV"
+date: 2026-04
 ---
