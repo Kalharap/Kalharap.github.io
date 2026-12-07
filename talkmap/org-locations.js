@@ -1,7 +1,7 @@
 var addressPoints = [
   [
-    "YOUR TALK TITLE<br />AGU Annual Meeting 2026; CITY, STATE",
-    -37.8141705,
-    144.9655616
+    "Long-Term Memory Behavior in Colorado River Streamflow Reconstructions and Implications for Drought Under Prolonged Warming<br />Annual Graduate & Professional Student Research Forum; Las Vegas, NV",
+    36.1674263,
+    -115.1484131
   ]
 ];
