@@ -27,7 +27,7 @@ My research tries to understand how streamflow in the Upper Colorado River Basin
 
 ## News
 
-- **Dec 2026**: Presenting two posters at AGU 2026.
+- **Dec 2026**: Presented two posters at AGU 2026.
 
 ## Contact
 
